@@ -1,0 +1,14 @@
+DerivedData/
+.build/
+xcuserdata/
+*.xcuserstate
+*.ipa
+*.dSYM.zip
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.cer
+*.key
+*.pem
+.env
+.env.*
