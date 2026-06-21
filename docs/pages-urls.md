@@ -5,6 +5,7 @@ App Store Connectには次のURLを入力します。
 - マーケティングURL: `https://unnnya5-hue.github.io/MoguNote/`
 - サポートURL: `https://unnnya5-hue.github.io/MoguNote/support.html`
 - プライバシーポリシーURL: `https://unnnya5-hue.github.io/MoguNote/privacy.html`
+- app-ads.txt: `https://unnnya5-hue.github.io/MoguNote/app-ads.txt`
 
 GitHub Pages設定:
 
